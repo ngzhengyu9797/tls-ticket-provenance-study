@@ -1,0 +1,4 @@
+./tk server 9825 stock ke 0 0 X25519MLKEM768:x25519_frodo640aes X25519MLKEM768:x25519_frodo640aes none $TMP/server_cert.pem
+./tk client 9825 $TMP 0 1000 ke 0 0 * X25519MLKEM768 x25519_frodo640aes 30
+./tk client 9825 $TMP 0 1000 ke 0 50 none X25519MLKEM768 x25519_frodo640aes 30
+./tk client 9825 $TMP 0 1000 ke 0 50 none X25519MLKEM768 x25519_frodo640aes 30

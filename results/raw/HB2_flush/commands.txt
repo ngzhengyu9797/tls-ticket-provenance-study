@@ -1,0 +1,5 @@
+./tk server 9814 flush dhe 1 0 X25519MLKEM768:x448_hqc3 x448_hqc3 x448_hqc3 $TMP/server_cert.pem
+./tk client 9814 $TMP 0 1000 dhe 1 0 * X25519MLKEM768 x448_hqc3 30
+./tk client 9814 $TMP 0 1000 dhe 1 50 x448_hqc3 X25519MLKEM768 x448_hqc3 30
+./tk client 9814 $TMP 0 1000 dhe 1 50 x448_hqc3 X25519MLKEM768 x448_hqc3 30
+TK_UNAWARE=1

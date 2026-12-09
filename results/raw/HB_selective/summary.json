@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "mode": "selective",
+  "kex": "dhe",
+  "early": 1,
+  "strict": 0,
+  "ga": "X25519MLKEM768",
+  "gb": "x448_hqc3",
+  "pct_b": 30,
+  "upd": 50,
+  "n": 1000,
+  "withdrawn": "X25519MLKEM768",
+  "unaware": false
+ },
+ "p1": {
+  "p50_us": 1755
+ },
+ "transition": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 659,
+  "full": 341,
+  "hrr": 341,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 341,
+  "bad_auth": 352,
+  "early_ok": 307,
+  "p50_us": 3185,
+  "p95_us": 4405,
+  "srv_cpu_us_per_conn": 1632,
+  "eligible": 307,
+  "eligible_resumed": 307
+ },
+ "steady": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 659,
+  "full": 341,
+  "hrr": 341,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 659,
+  "p50_us": 3302,
+  "p95_us": 6742,
+  "srv_cpu_us_per_conn": 1695
+ },
+ "fails": 0,
+ "case": "HB",
+ "desc": "HYPOTHETICAL. psk_dhe_ke + 0-RTT, updated clients check lineage"
+}

@@ -1,0 +1,20 @@
+selective=false
+ P1 full handshakes
+  client ticketA: resumed=false group=X25519MLKEM768
+  client ticketB: resumed=false group=X25519
+ P2 (A withdrawn; server CurvePreferences=[B])
+  client ticketA: resumed=true group=X25519
+  client ticketB: resumed=true group=X25519
+ P2 again (tickets issued under P2)
+  client ticketA: resumed=true group=X25519
+  client ticketB: resumed=true group=X25519
+selective=true
+ P1 full handshakes
+  client ticketA: resumed=false group=X25519MLKEM768
+  client ticketB: resumed=false group=X25519
+ P2 (A withdrawn; server CurvePreferences=[B])
+  client ticketA: resumed=false group=X25519
+  client ticketB: resumed=true group=X25519
+ P2 again (tickets issued under P2)
+  client ticketA: resumed=true group=X25519
+  client ticketB: resumed=true group=X25519

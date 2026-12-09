@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "mode": "selective",
+  "kex": "ke",
+  "early": 0,
+  "strict": 0,
+  "ga": "X25519MLKEM768",
+  "gb": "x25519_frodo640aes",
+  "pct_b": 30,
+  "upd": 50,
+  "n": 1000,
+  "withdrawn": "X25519MLKEM768",
+  "unaware": false
+ },
+ "p1": {
+  "p50_us": 2085
+ },
+ "transition": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 307,
+  "full": 693,
+  "hrr": 341,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 4534,
+  "p95_us": 10332,
+  "srv_cpu_us_per_conn": 2042,
+  "eligible": 307,
+  "eligible_resumed": 307
+ },
+ "steady": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 1000,
+  "full": 0,
+  "hrr": 0,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 1337,
+  "p95_us": 3722,
+  "srv_cpu_us_per_conn": 572
+ },
+ "fails": 0,
+ "case": "HE",
+ "desc": "HYPOTHETICAL. psk_ke, approved group is FrodoKEM hybrid instead of HQC"
+}

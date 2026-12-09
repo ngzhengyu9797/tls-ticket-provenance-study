@@ -1,0 +1,4 @@
+./tk server 9807 stock dhe 0 0 X25519MLKEM768:x448_hqc3 x448_hqc3 x448_hqc3 $TMP/server_cert.pem
+./tk client 9807 $TMP 0 1000 dhe 0 0 * X25519MLKEM768 x448_hqc3 30
+./tk client 9807 $TMP 0 1000 dhe 0 50 x448_hqc3 X25519MLKEM768 x448_hqc3 30
+./tk client 9807 $TMP 0 1000 dhe 0 50 x448_hqc3 X25519MLKEM768 x448_hqc3 30

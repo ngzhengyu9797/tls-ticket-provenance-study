@@ -1,0 +1,7 @@
+harness/ext
+harness/tk
+*.sess
+*.meta
+*.pem
+*.key
+__pycache__/

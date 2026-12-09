@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "mode": "selective",
+  "kex": "dhe",
+  "early": 0,
+  "strict": 0,
+  "ga": "X25519MLKEM768",
+  "gb": "x448_hqc3",
+  "pct_b": 30,
+  "upd": 50,
+  "n": 1000,
+  "withdrawn": "X25519MLKEM768",
+  "unaware": false
+ },
+ "p1": {
+  "p50_us": 2114
+ },
+ "transition": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 1000,
+  "full": 0,
+  "hrr": 341,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 693,
+  "early_ok": 0,
+  "p50_us": 3298,
+  "p95_us": 7620,
+  "srv_cpu_us_per_conn": 1986,
+  "eligible": 307,
+  "eligible_resumed": 307
+ },
+ "steady": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 1000,
+  "full": 0,
+  "hrr": 341,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 3178,
+  "p95_us": 5629,
+  "srv_cpu_us_per_conn": 1621
+ },
+ "fails": 0,
+ "case": "HA",
+ "desc": "HYPOTHETICAL withdrawal of ML-KEM-768. psk_dhe_ke, 0-RTT off (library default path)"
+}

@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "mode": "flush",
+  "kex": "ke",
+  "early": 0,
+  "strict": 0,
+  "ga": "X25519MLKEM768",
+  "gb": "x25519_frodo640aes",
+  "pct_b": 30,
+  "upd": 50,
+  "n": 1000,
+  "withdrawn": "X25519MLKEM768,x25519_frodo640aes",
+  "unaware": false
+ },
+ "p1": {
+  "p50_us": 1864
+ },
+ "transition": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 0,
+  "full": 1000,
+  "hrr": 0,
+  "bad_sess": 1000,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 4069,
+  "p95_us": 7452,
+  "srv_cpu_us_per_conn": 1628,
+  "eligible": 307,
+  "eligible_resumed": 0
+ },
+ "steady": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 493,
+  "full": 507,
+  "hrr": 0,
+  "bad_sess": 1000,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 493,
+  "early_ok": 0,
+  "p50_us": 1886,
+  "p95_us": 7979,
+  "srv_cpu_us_per_conn": 1360
+ },
+ "fails": 0,
+ "case": "HF",
+ "desc": "HYPOTHETICAL. Coarse label: both groups withdrawn but still negotiated, so the fallback also violates policy. psk_ke"
+}

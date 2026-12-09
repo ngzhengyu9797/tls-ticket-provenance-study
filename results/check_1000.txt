@@ -1,0 +1,30 @@
+| case | mode | 0-RTT sent on prohibited ticket | 0-RTT accepted on prohibited ticket | sessions without approved key material | reuse of withdrawn-origin ticket | eligible tickets resumed | full handshakes | steady: sessions without approved key material |
+|---|---|---|---|---|---|---|---|---|
+| HA | flush | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HA | selective | 0 | 0 | 0 | 693 | 307/307 | 0 | 0 |
+| HA | stock | 0 | 0 | 0 | 693 | 307/307 | 0 | 0 |
+| HB2 | flush | 693 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HB2 | selective | 693 | 0 | 0 | 352 | 307/307 | 341 | 0 |
+| HB2 | stock | 693 | 352 | 0 | 352 | 307/307 | 341 | 0 |
+| HB | flush | 341 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HB | selective | 341 | 0 | 0 | 352 | 307/307 | 341 | 0 |
+| HB | stock | 341 | 0 | 0 | 352 | 307/307 | 341 | 0 |
+| HC | flush | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HC | selective | 0 | 0 | 0 | 0 | 307/307 | 693 | 0 |
+| HC | stock | 0 | 0 | 341 | 341 | 307/307 | 352 | 341 |
+| HD | flush | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HD | selective | 0 | 0 | 0 | 0 | 307/307 | 693 | 0 |
+| HD | stock | 0 | 0 | 0 | 693 | 307/307 | 0 | 0 |
+| HE | flush | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
+| HE | selective | 0 | 0 | 0 | 0 | 307/307 | 693 | 0 |
+| HE | stock | 0 | 0 | 341 | 341 | 307/307 | 352 | 341 |
+| HF | flush | 0 | 0 | 1000 | 0 | 0/0 | 1000 | 1000 |
+| HF | selective | 0 | 0 | 1000 | 0 | 0/0 | 1000 | 1000 |
+| HF | stock | 0 | 0 | 1000 | 493 | 0/0 | 507 | 1000 |
+| R1 | flush | 0 | 0 | 0 | 0 | 0/1000 | 1000 | 0 |
+| R1 | selective | 0 | 0 | 0 | 0 | 1000/1000 | 0 | 0 |
+| R1 | stock | 0 | 0 | 0 | 0 | 1000/1000 | 0 | 0 |
+| R2 | flush | 0 | 0 | 0 | 0 | 0/1000 | 1000 | 0 |
+| R2 | selective | 0 | 0 | 0 | 0 | 1000/1000 | 0 | 0 |
+| R2 | stock | 0 | 0 | 0 | 0 | 1000/1000 | 0 | 0 |
+mismatches: 0

@@ -1,0 +1,53 @@
+{
+ "cfg": {
+  "mode": "selective",
+  "kex": "ke",
+  "early": 0,
+  "strict": 0,
+  "ga": "X25519MLKEM768",
+  "gb": "x448_hqc3",
+  "pct_b": 30,
+  "upd": 50,
+  "n": 1000,
+  "withdrawn": "",
+  "unaware": false
+ },
+ "p1": {
+  "p50_us": 1840
+ },
+ "transition": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 1000,
+  "full": 0,
+  "hrr": 0,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 987,
+  "p95_us": 1832,
+  "srv_cpu_us_per_conn": 419,
+  "eligible": 307,
+  "eligible_resumed": 307
+ },
+ "steady": {
+  "conns": 1000,
+  "ok": 1000,
+  "resumed": 1000,
+  "full": 0,
+  "hrr": 0,
+  "bad_sess": 0,
+  "bad_early_accepted": 0,
+  "bad_early_sent": 0,
+  "bad_auth": 0,
+  "early_ok": 0,
+  "p50_us": 919,
+  "p95_us": 2009,
+  "srv_cpu_us_per_conn": 475
+ },
+ "fails": 0,
+ "case": "R2",
+ "desc": "Replay: Nov 2026 lattice result. No withdrawal (watch only). psk_ke"
+}
