@@ -4,7 +4,7 @@ An OpenSSL 3.5.10 case study. Status: exploratory, one machine, one run. Not a n
 
 ## Question
 
-A TLS 1.3 server changes its key-exchange policy. Invalidating every ticket issued before the change is safe and simple.
+A TLS 1.3 server changes its key-exchange policy. Invalidating every old ticket prevents the server from accepting it for resumption.
 Can it instead keep the tickets whose origin still satisfies the new policy, without accepting the others for a use the policy forbids?
 
 ## Summary
@@ -13,7 +13,7 @@ Can it instead keep the tickets whose origin still satisfies the new policy, wit
    stock OpenSSL and the selective policy both resumed 1,000 of 1,000 connections, and no session lacked approved key material.
    Invalidating all tickets forced 1,000 full handshakes for no gain under the delayed-break model used here.
 2. **PSK-only resumption (`psk_ke`): selective enforcement earns its cost.** Stock accepted 341 sessions with no approved key
-   material, and kept doing so in steady state. Selective accepted 0, resumed all 307 eligible tickets, and needed 693 full
+   material, and kept doing so in steady state. Selective accepted 0, resumed all 307 approved-origin tickets, and needed 693 full
    handshakes. Invalidate-all needed 1,000.
 3. **0-RTT: the server's authority ends at acceptance.** With no client checking ticket history, 693 early-data flights were
    sent on withdrawn-origin tickets in all three server modes. Stock accepted 352 of them; selective and invalidate-all accepted 0.
@@ -77,7 +77,7 @@ Cases (H = clearly hypothetical withdrawal of ML-KEM-768; R = replay of a real 2
 
 ## Decision counts (transition round, 1,000 connections)
 
-| Case | Mode | Sessions without approved key material | Reuse of withdrawn-origin ticket | 0-RTT sent on such a ticket | 0-RTT accepted on such a ticket | Eligible tickets resumed | Full handshakes | Steady state: sessions without approved key material |
+| Case | Mode | Sessions without approved key material | Reuse of withdrawn-origin ticket | 0-RTT sent on such a ticket | 0-RTT accepted on such a ticket | Approved-origin tickets resumed | Full handshakes | Steady state: sessions without approved key material |
 |---|---|---|---|---|---|---|---|---|
 | HA | Stock | 0 | 693 | 0 | 0 | 307/307 | 0 | 0 |
 | HA | Invalidate all | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
@@ -110,7 +110,8 @@ Cases (H = clearly hypothetical withdrawal of ML-KEM-768; R = replay of a real 2
 Reading the table:
 
 - "Reuse of withdrawn-origin ticket" is prohibited only in HD. In the other cases a fresh approved exchange makes the resumed session acceptable under the delayed-break model.
-- HF shows that discarding tickets is not enough when the fallback handshake itself violates policy: all 1,000 full handshakes completed on a withdrawn group.
+- "Approved-origin tickets resumed" counts tickets whose origin is still approved. In HA the other 693 resumptions are also permitted, because the fresh approved exchange supplies approved key material.
+- HF shows that discarding tickets is not enough when the fallback handshake itself violates policy. Stock completed 507 full handshakes and 493 resumptions; invalidate-all and selective each completed 1,000 full handshakes. In all three modes, all 1,000 sessions lacked approved key material.
 - In HB and HB2, 341 clients that still lead with the withdrawn group receive a HelloRetryRequest and a full handshake in every round.
 
 ### Cross-check

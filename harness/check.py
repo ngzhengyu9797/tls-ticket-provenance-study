@@ -46,7 +46,7 @@ for name in sorted(os.listdir(os.path.join(out,'raw'))):
         if a!=b_: bad+=1; print('HARNESS MISMATCH',name,a,b_)
     rows.append(dict(case=S['case'],mode=c['mode'],desc=S['desc'],transition=t,steady=s,p50=H['p50_us'],p95=H['p95_us'],cpu=H['srv_cpu_us_per_conn'],sp50=HS['p50_us'],sp95=HS['p95_us'],scpu=HS['srv_cpu_us_per_conn'],hrr=H['hrr']))
 json.dump(rows,open(os.path.join(out,'checked.json'),'w'),indent=1)
-print('| case | mode | 0-RTT sent on prohibited ticket | 0-RTT accepted on prohibited ticket | sessions without approved key material | reuse of withdrawn-origin ticket | eligible tickets resumed | full handshakes | steady: sessions without approved key material |')
+print('| case | mode | 0-RTT sent on prohibited ticket | 0-RTT accepted on prohibited ticket | sessions without approved key material | reuse of withdrawn-origin ticket | approved-origin tickets resumed | full handshakes | steady: sessions without approved key material |')
 print('|---|---|---|---|---|---|---|---|---|')
 for r in rows:
     t=r['transition']; print(f"| {r['case']} | {r['mode']} | {t['sent']} | {t['accepted']} | {t['conf']} | {t['reuse']} | {t['elig_res']}/{t['elig']} | {t['full']} | {r['steady']['conf']} |")

@@ -1,4 +1,4 @@
-| case | mode | 0-RTT sent on prohibited ticket | 0-RTT accepted on prohibited ticket | sessions without approved key material | reuse of withdrawn-origin ticket | eligible tickets resumed | full handshakes | steady: sessions without approved key material |
+| case | mode | 0-RTT sent on prohibited ticket | 0-RTT accepted on prohibited ticket | sessions without approved key material | reuse of withdrawn-origin ticket | approved-origin tickets resumed | full handshakes | steady: sessions without approved key material |
 |---|---|---|---|---|---|---|---|---|
 | HA | flush | 0 | 0 | 0 | 0 | 0/307 | 1000 | 0 |
 | HA | selective | 0 | 0 | 0 | 693 | 307/307 | 0 | 0 |
