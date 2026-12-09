@@ -185,7 +185,7 @@ Scoped to the paths actually exercised.
 
 ```sh
 cd harness
-./build.sh                         # builds OpenSSL 3.5.10, liboqs, oqs-provider, ./tk  (needs git gcc make perl cmake ninja)
+./build.sh                         # builds OpenSSL 3.5.10, liboqs, oqs-provider, ./tk  (needs git gcc g++ make perl cmake ninja python3; Go 1.27.5 for the Go check)
 python3 matrix.py 1000 ../results  # writes results/raw/<case>_<mode>/ and results/results.json
 python3 check.py ../results        # independent cross-check, writes results/checked.json
 cd go && go run .                  # Go two-ticket check
@@ -193,6 +193,8 @@ cd go && go run .                  # Go two-ticket check
 
 Each `results/raw/<case>_<mode>/commands.txt` lists the exact server and client commands. `HB2` runs with `TK_UNAWARE=1`.
 Session files, ticket metadata and the server certificate are created in a temporary directory and deleted after each run; the server key exists only in memory.
+
+A reproduction from a fresh clone in a clean container is recorded in [REPRODUCTION.md](REPRODUCTION.md).
 
 ## Files
 
