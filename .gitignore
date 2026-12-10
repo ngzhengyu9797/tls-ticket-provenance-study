@@ -5,3 +5,5 @@ harness/tk
 *.pem
 *.key
 __pycache__/
+results/early_data/state/
+results/early_data/authority/

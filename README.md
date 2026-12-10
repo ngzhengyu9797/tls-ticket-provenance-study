@@ -25,6 +25,12 @@ Can it instead keep the tickets whose origin still satisfies the new policy, wit
 Tracking the origin of resumption credentials is not a new idea: see Roy, "Post-Quantum TLS Migration" (ePrint 2026/1703), section 6.12.
 What this repository adds is the measured behaviour of one library under specific configurations.
 
+## Follow-up: client check for 0-RTT under an expiring policy
+
+[spec/EARLY_DATA_POLICY.md](spec/EARLY_DATA_POLICY.md) adds a client-side check (`harness/edpolicy.h`) that permits early data
+only under a current signed policy snapshot and an approved ticket history, and measures the stale window of a client that
+misses a withdrawal. Reproduce: `cd harness && ./build.sh && python3 edrun.py ../results/early_data`.
+
 ## Policy model
 
 See [spec/TWO_TICKETS.md](spec/TWO_TICKETS.md). In short:

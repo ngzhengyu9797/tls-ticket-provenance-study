@@ -1,0 +1,351 @@
+{
+ "params": {
+  "L": 3600,
+  "withdrawal": 1000,
+  "first_expiry": 3600,
+  "refresh": 4000,
+  "end": 5400,
+  "req_bytes": 512,
+  "sends_per_run": 174
+ },
+ "rows": [
+  {
+   "scenario": "control",
+   "desc": "No withdrawal; reissued snapshots arrive on time",
+   "mode": "stock",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 168,
+   "kept": 168,
+   "rt": 6,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "control",
+   "desc": "No withdrawal; reissued snapshots arrive on time",
+   "mode": "off",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 168,
+   "kept": 0,
+   "rt": 174,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": null
+  },
+  {
+   "scenario": "control",
+   "desc": "No withdrawal; reissued snapshots arrive on time",
+   "mode": "agecap",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 168,
+   "kept": 162,
+   "rt": 12,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "control",
+   "desc": "No withdrawal; reissued snapshots arrive on time",
+   "mode": "check",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 168,
+   "kept": 166,
+   "rt": 8,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "prompt",
+   "desc": "A withdrawn at 1000; update arrives at once",
+   "mode": "stock",
+   "sent": 36864,
+   "accepted": 36864,
+   "elig": 96,
+   "kept": 96,
+   "rt": 6,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "prompt",
+   "desc": "A withdrawn at 1000; update arrives at once",
+   "mode": "off",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 96,
+   "kept": 0,
+   "rt": 174,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": null
+  },
+  {
+   "scenario": "prompt",
+   "desc": "A withdrawn at 1000; update arrives at once",
+   "mode": "agecap",
+   "sent": 35328,
+   "accepted": 35328,
+   "elig": 96,
+   "kept": 93,
+   "rt": 12,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "prompt",
+   "desc": "A withdrawn at 1000; update arrives at once",
+   "mode": "check",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 163,
+   "rt": 11,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "missed",
+   "desc": "A withdrawn at 1000; client offline until 4000",
+   "mode": "stock",
+   "sent": 36864,
+   "accepted": 36864,
+   "elig": 96,
+   "kept": 96,
+   "rt": 6,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 9216,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "missed",
+   "desc": "A withdrawn at 1000; client offline until 4000",
+   "mode": "off",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 96,
+   "kept": 0,
+   "rt": 174,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": null
+  },
+  {
+   "scenario": "missed",
+   "desc": "A withdrawn at 1000; client offline until 4000",
+   "mode": "agecap",
+   "sent": 35328,
+   "accepted": 35328,
+   "elig": 96,
+   "kept": 93,
+   "rt": 12,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 6144,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "missed",
+   "desc": "A withdrawn at 1000; client offline until 4000",
+   "mode": "check",
+   "sent": 21504,
+   "accepted": 21504,
+   "elig": 114,
+   "kept": 103,
+   "rt": 11,
+   "delivered": 156,
+   "held": 18,
+   "last": 3599,
+   "renew_after_expiry": 18,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "restart",
+   "desc": "A withdrawn at 1000; update never arrives; tickets keep being renewed",
+   "mode": "stock",
+   "sent": 36864,
+   "accepted": 36864,
+   "elig": 96,
+   "kept": 96,
+   "rt": 6,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 30720,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "restart",
+   "desc": "A withdrawn at 1000; update never arrives; tickets keep being renewed",
+   "mode": "off",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 96,
+   "kept": 0,
+   "rt": 174,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": null
+  },
+  {
+   "scenario": "restart",
+   "desc": "A withdrawn at 1000; update never arrives; tickets keep being renewed",
+   "mode": "agecap",
+   "sent": 35328,
+   "accepted": 35328,
+   "elig": 96,
+   "kept": 93,
+   "rt": 12,
+   "delivered": 174,
+   "held": 0,
+   "last": 5300,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 27648,
+   "b_first_early_after_refresh": 4100
+  },
+  {
+   "scenario": "restart",
+   "desc": "A withdrawn at 1000; update never arrives; tickets keep being renewed",
+   "mode": "check",
+   "sent": 21504,
+   "accepted": 21504,
+   "elig": 96,
+   "kept": 64,
+   "rt": 8,
+   "delivered": 114,
+   "held": 60,
+   "last": 3599,
+   "renew_after_expiry": 60,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": null
+  },
+  {
+   "scenario": "missed, clock 120 s slow",
+   "desc": "As missed; client clock 120 s behind, no margin",
+   "mode": "check",
+   "sent": 24576,
+   "accepted": 24576,
+   "elig": 114,
+   "kept": 106,
+   "rt": 2,
+   "delivered": 156,
+   "held": 18,
+   "last": 3700,
+   "renew_after_expiry": 12,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4300
+  },
+  {
+   "scenario": "missed, clock 120 s slow, margin 120",
+   "desc": "As missed; client clock 120 s behind, 120 s margin",
+   "mode": "check",
+   "sent": 21504,
+   "accepted": 21504,
+   "elig": 114,
+   "kept": 100,
+   "rt": 2,
+   "delivered": 144,
+   "held": 30,
+   "last": 3599,
+   "renew_after_expiry": 24,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4300
+  }
+ ],
+ "checks": [
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ]
+ ]
+}

@@ -2,6 +2,7 @@
  * server: tk server PORT MODE(stock|flush|selective) KEX(dhe|ke) EARLY(0|1) STRICT(0|1) GROUPS_P1 GROUPS_P2 APPROVED_P2 CERT_OUT
  *         SIGUSR1 switches policy P1 -> P2.
  * client: tk client PORT DIR FIRST LAST KEX EARLY UPDATED_PCT APPROVED GROUP_A (env TK_CA = server certificate) GROUP_B PCT_B
+ * early-data policy client: tk ed-authority | ed-snapshot | ed-accept | ed-send (see edclient.c, edpolicy.h)
  * Lineage ("contributors") = set of key-exchange groups, any one of which keeps the secret confidential. */
 #include <openssl/ssl.h>
 #include <openssl/err.h>
@@ -140,7 +141,8 @@ static int server(int argc, char **argv) {
                 if (r == SSL_READ_EARLY_DATA_ERROR) { ok = 0; break; } en += n; if (r == SSL_READ_EARLY_DATA_FINISH) break; } }
         if (ok && SSL_accept(s) <= 0) ok = 0;
         int ea = ok && SSL_get_early_data_status(s) == SSL_EARLY_DATA_ACCEPTED;
-        int r = ok ? SSL_read(s, buf, sizeof buf) : -1;
+        /* TK_EARLY_IS_REQ: accepted early data is the whole request, so do not wait for a second one */
+        int r = !ok ? -1 : (ea && en && getenv("TK_EARLY_IS_REQ")) ? 1 : SSL_read(s, buf, sizeof buf);
         struct rusage ru; getrusage(RUSAGE_SELF, &ru);
         long cpu = (long)((ru.ru_utime.tv_sec + ru.ru_stime.tv_sec) * 1000000L + ru.ru_utime.tv_usec + ru.ru_stime.tv_usec);
         if (r > 0) { int reused = SSL_session_reused(s);
@@ -148,10 +150,10 @@ static int server(int argc, char **argv) {
             int t_sess = tainted(c.new_c, approved);
             int t_early = ea && tainted(c.psk_c, approved);
             int t_auth = reused && tainted(c.psk_c, approved);
-            printf("conn pol=%d resumed=%d kex=%d hrr=%d group=%s early=%d psk=[%s] sess=[%s] t_sess=%d t_early=%d t_auth=%d cpu_us=%ld\n",
-                   policy_ver, reused, c.kex, c.hrr, c.kex ? grp(s) : "-", ea, c.psk_c, c.new_c, t_sess, t_early, t_auth, cpu);
+            printf("conn pol=%d resumed=%d kex=%d hrr=%d group=%s early=%d psk=[%s] sess=[%s] t_sess=%d t_early=%d t_auth=%d cpu_us=%ld early_bytes=%zu\n",
+                   policy_ver, reused, c.kex, c.hrr, c.kex ? grp(s) : "-", ea, c.psk_c, c.new_c, t_sess, t_early, t_auth, cpu, ea ? en : (size_t)0);
             SSL_write(s, "ok\n", 3);
-        } else { printf("fail pol=%d cpu_us=%ld\n", policy_ver, cpu); }
+        } else { printf("fail pol=%d cpu_us=%ld early_bytes=%zu\n", policy_ver, cpu, ea ? en : (size_t)0); }
         fflush(stdout); SSL_shutdown(s); SSL_free(s); close(fd);
     }
     return 0;
@@ -218,10 +220,12 @@ static int client(int argc, char **argv) {
     }
     return 0;
 }
+#include "edclient.c"
 int main(int argc, char **argv) {
     OSSL_PROVIDER_load(NULL, "default"); if (!OSSL_PROVIDER_load(NULL, "oqsprovider")) { ERR_print_errors_fp(stderr); return 1; }
     cidx = SSL_get_ex_new_index(0, NULL, NULL, NULL, NULL);
     if (argc > 1 && !strcmp(argv[1], "server")) return server(argc, argv);
     if (argc > 1 && !strcmp(argv[1], "client")) return client(argc, argv);
+    if (argc > 1 && !strncmp(argv[1], "ed-", 3)) return ed_main(argc, argv);
     return 2;
 }

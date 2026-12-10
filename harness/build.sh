@@ -1,5 +1,6 @@
 #!/bin/sh
 # Builds OpenSSL 3.5.10, liboqs and oqs-provider under ./ext, then the harness binary ./tk.
+# Also builds the early-data policy client (edclient.c, edpolicy.h), which tk.c includes.
 # Needs: git, gcc, make, perl, cmake, ninja.
 set -e
 cd "$(dirname "$0")"; mkdir -p ext; E="$PWD/ext"
