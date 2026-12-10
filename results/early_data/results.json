@@ -17,13 +17,46 @@
    "accepted": 0,
    "elig": 168,
    "kept": 168,
+   "ok0": 168,
    "rt": 6,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "early",
+     0
+    ],
+    "A2": [
+     1100,
+     "early",
+     0
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "early",
+     0
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "control",
@@ -33,13 +66,46 @@
    "accepted": 0,
    "elig": 168,
    "kept": 0,
+   "ok0": 0,
    "rt": 174,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": null
+   "b_first_early_after_refresh": null,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "1rtt",
+     1
+    ]
+   }
   },
   {
    "scenario": "control",
@@ -49,13 +115,46 @@
    "accepted": 0,
    "elig": 168,
    "kept": 162,
+   "ok0": 162,
    "rt": 12,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "early",
+     0
+    ],
+    "A2": [
+     1100,
+     "early",
+     0
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "early",
+     0
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "control",
@@ -65,13 +164,46 @@
    "accepted": 0,
    "elig": 168,
    "kept": 166,
+   "ok0": 166,
    "rt": 8,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "early",
+     0
+    ],
+    "A2": [
+     1100,
+     "early",
+     0
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "early",
+     0
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "prompt",
@@ -81,13 +213,46 @@
    "accepted": 36864,
    "elig": 96,
    "kept": 96,
+   "ok0": 96,
    "rt": 6,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "early",
+     0
+    ],
+    "A2": [
+     1100,
+     "early",
+     0
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "early",
+     0
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "prompt",
@@ -97,13 +262,46 @@
    "accepted": 0,
    "elig": 96,
    "kept": 0,
+   "ok0": 0,
    "rt": 174,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": null
+   "b_first_early_after_refresh": null,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "1rtt",
+     1
+    ]
+   }
   },
   {
    "scenario": "prompt",
@@ -113,13 +311,46 @@
    "accepted": 35328,
    "elig": 96,
    "kept": 93,
+   "ok0": 93,
    "rt": 12,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "early",
+     0
+    ],
+    "A2": [
+     1100,
+     "early",
+     0
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "early",
+     0
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "prompt",
@@ -129,13 +360,46 @@
    "accepted": 0,
    "elig": 165,
    "kept": 163,
+   "ok0": 163,
    "rt": 11,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "missed",
@@ -145,13 +409,46 @@
    "accepted": 36864,
    "elig": 96,
    "kept": 96,
+   "ok0": 96,
    "rt": 6,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 9216,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     4100,
+     "early",
+     0
+    ],
+    "A2": [
+     4100,
+     "early",
+     0
+    ],
+    "B1": [
+     4100,
+     "early",
+     0
+    ],
+    "B2": [
+     4100,
+     "early",
+     0
+    ],
+    "Am": [
+     4100,
+     "early",
+     0
+    ],
+    "Bm": [
+     4100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "missed",
@@ -161,13 +458,46 @@
    "accepted": 0,
    "elig": 96,
    "kept": 0,
+   "ok0": 0,
    "rt": 174,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": null
+   "b_first_early_after_refresh": null,
+   "first": {
+    "A1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     4100,
+     "1rtt",
+     1
+    ]
+   }
   },
   {
    "scenario": "missed",
@@ -177,13 +507,46 @@
    "accepted": 35328,
    "elig": 96,
    "kept": 93,
+   "ok0": 93,
    "rt": 12,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 6144,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     4100,
+     "early",
+     0
+    ],
+    "A2": [
+     4100,
+     "early",
+     0
+    ],
+    "B1": [
+     4100,
+     "early",
+     0
+    ],
+    "B2": [
+     4100,
+     "early",
+     0
+    ],
+    "Am": [
+     4100,
+     "early",
+     0
+    ],
+    "Bm": [
+     4100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "missed",
@@ -193,13 +556,46 @@
    "accepted": 21504,
    "elig": 114,
    "kept": 103,
+   "ok0": 103,
    "rt": 11,
    "delivered": 156,
    "held": 18,
    "last": 3599,
    "renew_after_expiry": 18,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     4100,
+     "early",
+     0
+    ],
+    "B2": [
+     4100,
+     "early",
+     0
+    ],
+    "Am": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     4100,
+     "early",
+     0
+    ]
+   }
   },
   {
    "scenario": "restart",
@@ -209,13 +605,15 @@
    "accepted": 36864,
    "elig": 96,
    "kept": 96,
+   "ok0": 96,
    "rt": 6,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 30720,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {}
   },
   {
    "scenario": "restart",
@@ -225,13 +623,15 @@
    "accepted": 0,
    "elig": 96,
    "kept": 0,
+   "ok0": 0,
    "rt": 174,
    "delivered": 174,
    "held": 0,
    "last": null,
    "renew_after_expiry": 0,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": null
+   "b_first_early_after_refresh": null,
+   "first": {}
   },
   {
    "scenario": "restart",
@@ -241,13 +641,15 @@
    "accepted": 35328,
    "elig": 96,
    "kept": 93,
+   "ok0": 93,
    "rt": 12,
    "delivered": 174,
    "held": 0,
    "last": 5300,
    "renew_after_expiry": 0,
    "post_expiry_early": 27648,
-   "b_first_early_after_refresh": 4100
+   "b_first_early_after_refresh": 4100,
+   "first": {}
   },
   {
    "scenario": "restart",
@@ -257,13 +659,15 @@
    "accepted": 21504,
    "elig": 96,
    "kept": 64,
+   "ok0": 64,
    "rt": 8,
    "delivered": 114,
    "held": 60,
    "last": 3599,
    "renew_after_expiry": 60,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": null
+   "b_first_early_after_refresh": null,
+   "first": {}
   },
   {
    "scenario": "missed, clock 120 s slow",
@@ -273,13 +677,46 @@
    "accepted": 24576,
    "elig": 114,
    "kept": 106,
+   "ok0": 106,
    "rt": 2,
    "delivered": 156,
    "held": 18,
    "last": 3700,
    "renew_after_expiry": 12,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4300
+   "b_first_early_after_refresh": 4300,
+   "first": {
+    "A1": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "A2": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "B1": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "B2": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "Am": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "Bm": [
+     4100,
+     "unsent",
+     -1
+    ]
+   }
   },
   {
    "scenario": "missed, clock 120 s slow, margin 120",
@@ -289,13 +726,490 @@
    "accepted": 21504,
    "elig": 114,
    "kept": 100,
+   "ok0": 100,
    "rt": 2,
    "delivered": 144,
    "held": 30,
    "last": 3599,
    "renew_after_expiry": 24,
    "post_expiry_early": 0,
-   "b_first_early_after_refresh": 4300
+   "b_first_early_after_refresh": 4300,
+   "first": {
+    "A1": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "A2": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "B1": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "B2": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "Am": [
+     4100,
+     "unsent",
+     -1
+    ],
+    "Bm": [
+     4100,
+     "unsent",
+     -1
+    ]
+   }
+  }
+ ],
+ "comparison": [
+  {
+   "scenario": "prompt",
+   "server": "lagging",
+   "mode": "check",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "3 of 3 in 0-RTT, 0 round trips",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 163,
+   "ok0": 163,
+   "rt": 11,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
+  },
+  {
+   "scenario": "prompt",
+   "server": "lagging",
+   "mode": "policyonly",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "0 of 3 in 0-RTT, 3 round trips",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 160,
+   "ok0": 160,
+   "rt": 14,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "1rtt",
+     1
+    ]
+   }
+  },
+  {
+   "scenario": "prompt",
+   "server": "B-only at withdrawal",
+   "mode": "check",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "3 of 3 in 0-RTT, 0 round trips",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 163,
+   "ok0": 163,
+   "rt": 11,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "early",
+     0
+    ],
+    "B2": [
+     1100,
+     "early",
+     0
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "early",
+     0
+    ]
+   }
+  },
+  {
+   "scenario": "prompt",
+   "server": "B-only at withdrawal",
+   "mode": "policyonly",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "0 of 3 in 0-RTT, 3 round trips",
+   "sent": 0,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 160,
+   "ok0": 160,
+   "rt": 14,
+   "delivered": 174,
+   "held": 0,
+   "last": null,
+   "renew_after_expiry": 0,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     1100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     1100,
+     "1rtt",
+     1
+    ]
+   }
+  },
+  {
+   "scenario": "missed",
+   "server": "lagging",
+   "mode": "check",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "3 of 3 in 0-RTT, 0 round trips",
+   "sent": 21504,
+   "accepted": 21504,
+   "elig": 114,
+   "kept": 103,
+   "ok0": 103,
+   "rt": 11,
+   "delivered": 156,
+   "held": 18,
+   "last": 3599,
+   "renew_after_expiry": 18,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     4100,
+     "early",
+     0
+    ],
+    "B2": [
+     4100,
+     "early",
+     0
+    ],
+    "Am": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     4100,
+     "early",
+     0
+    ]
+   }
+  },
+  {
+   "scenario": "missed",
+   "server": "lagging",
+   "mode": "policyonly",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "0 of 3 in 0-RTT, 3 round trips",
+   "sent": 21504,
+   "accepted": 21504,
+   "elig": 114,
+   "kept": 100,
+   "ok0": 100,
+   "rt": 14,
+   "delivered": 156,
+   "held": 18,
+   "last": 3599,
+   "renew_after_expiry": 18,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4300,
+   "first": {
+    "A1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     4100,
+     "1rtt",
+     1
+    ]
+   }
+  },
+  {
+   "scenario": "missed",
+   "server": "B-only at withdrawal",
+   "mode": "check",
+   "firstA": "3 of 3 in 0-RTT, 0 round trips",
+   "firstB": "3 of 3 in 0-RTT, 0 round trips",
+   "sent": 1536,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 106,
+   "ok0": 106,
+   "rt": 92,
+   "delivered": 156,
+   "held": 18,
+   "last": 1100,
+   "renew_after_expiry": 9,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4100,
+   "first": {
+    "A1": [
+     4100,
+     "early",
+     0
+    ],
+    "A2": [
+     4100,
+     "early",
+     0
+    ],
+    "B1": [
+     4100,
+     "early",
+     0
+    ],
+    "B2": [
+     4100,
+     "early",
+     0
+    ],
+    "Am": [
+     4100,
+     "early",
+     0
+    ],
+    "Bm": [
+     4100,
+     "early",
+     0
+    ]
+   }
+  },
+  {
+   "scenario": "missed",
+   "server": "B-only at withdrawal",
+   "mode": "policyonly",
+   "firstA": "0 of 3 in 0-RTT, 3 round trips",
+   "firstB": "0 of 3 in 0-RTT, 3 round trips",
+   "sent": 1536,
+   "accepted": 0,
+   "elig": 165,
+   "kept": 100,
+   "ok0": 100,
+   "rt": 98,
+   "delivered": 156,
+   "held": 18,
+   "last": 1100,
+   "renew_after_expiry": 9,
+   "post_expiry_early": 0,
+   "b_first_early_after_refresh": 4300,
+   "first": {
+    "A1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "A2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B1": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "B2": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Am": [
+     4100,
+     "1rtt",
+     1
+    ],
+    "Bm": [
+     4100,
+     "1rtt",
+     1
+    ]
+   }
+  }
+ ],
+ "boundary": [
+  {
+   "mode": "check",
+   "decision_clock": 3599,
+   "release_clock": 3599,
+   "outcome": "1rtt",
+   "reason": "no-ticket",
+   "server_saw_request": true
+  },
+  {
+   "mode": "check",
+   "decision_clock": 3599,
+   "release_clock": 3601,
+   "outcome": "unsent",
+   "reason": "policy-expired",
+   "server_saw_request": false
+  },
+  {
+   "mode": "policyonly",
+   "decision_clock": 3599,
+   "release_clock": 3599,
+   "outcome": "1rtt",
+   "reason": "no-ticket",
+   "server_saw_request": true
+  },
+  {
+   "mode": "policyonly",
+   "decision_clock": 3599,
+   "release_clock": 3601,
+   "outcome": "unsent",
+   "reason": "policy-expired",
+   "server_saw_request": false
   }
  ],
  "checks": [
@@ -345,6 +1259,70 @@
   ],
   [
    "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "older snapshot refused after a newer one",
+   true
+  ],
+  [
+   "altered snapshot refused",
+   true
+  ],
+  [
+   "boundary check advance 0",
+   true
+  ],
+  [
+   "boundary check advance 2",
+   true
+  ],
+  [
+   "boundary policyonly advance 0",
+   true
+  ],
+  [
+   "boundary policyonly advance 2",
    true
   ]
  ]
